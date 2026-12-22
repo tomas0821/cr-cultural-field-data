@@ -6,7 +6,7 @@ Published as: T. Rojas, R. Thorat, *Where does the cultural field live? A slowly
 
 The study tests the diffusive "cultural field" model of electoral correlations on the Costa Rican electoral district (*distrito electoral*, ~2 100 units) using six presidential result sets (2010, 2014, 2018, 2022 first round and run-off, 2026) and a kinship kernel computed from the surnames of all electors in the national roll (Lasker isonymy distance and Bhattacharyya surname-overlap between districts).
 
-Archived at Zenodo: concept DOI [10.5281/zenodo.23623125](https://doi.org/10.5281/zenodo.23623125) (v1.0.0: [10.5281/zenodo.23623126](https://doi.org/10.5281/zenodo.23623126)).
+Archived at Zenodo: concept DOI [10.5281/zenodo.23623125](https://doi.org/10.5281/zenodo.23623125) (v1.0.0: [10.5281/zenodo.23623126](https://doi.org/10.5281/zenodo.23623126); v1.0.1, metadata only, linked to the article: [10.5281/zenodo.25529793](https://doi.org/10.5281/zenodo.25529793)).
 
 ## Layout
 
