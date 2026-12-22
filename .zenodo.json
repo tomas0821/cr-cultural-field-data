@@ -1,6 +1,6 @@
 {
   "title": "Cultural field of electoral turnout in Costa Rica, 2010-2026: derived data and analysis code",
-  "description": "Derived district-level tables, Lasker isonymy and surname-overlap matrices, model outputs and analysis code for the study of the cultural-field model of electoral turnout on the Costa Rican electoral districts (six presidential result sets, 2010-2026), with a kinship kernel measured from the surnames of the national electoral roll. Companion to the manuscript \"Where does the cultural field live? A slowly drifting kinship landscape, not a diffusing field, in Costa Rican turnout, 2010-2026\".",
+  "description": "Derived district-level tables, Lasker isonymy and surname-overlap matrices, model outputs and analysis code for the study of the cultural-field model of electoral turnout on the Costa Rican electoral districts (six presidential result sets, 2010-2026), with a kinship kernel measured from the surnames of the national electoral roll. Companion to the article T. Rojas and R. Thorat, \"Where does the cultural field live? A slowly drifting kinship landscape, with no detectable diffusing field, in Costa Rican turnout, 2010-2026\", Eur. Phys. J. B 99, 219 (2026), https://doi.org/10.1140/epjb/s10051-026-01330-z.",
   "creators": [
     {
       "name": "Rojas, Tomas",
@@ -25,5 +25,14 @@
     "Costa Rica",
     "sociophysics"
   ],
-  "notes": "Code under the MIT licence; derived data under CC BY 4.0. Raw electoral files are published by the Tribunal Supremo de Elecciones of Costa Rica and are not redistributed."
+  "notes": "Code under the MIT licence; derived data under CC BY 4.0. Raw electoral files are published by the Tribunal Supremo de Elecciones of Costa Rica and are not redistributed.",
+  "related_identifiers": [
+    {
+      "identifier": "10.1140/epjb/s10051-026-01330-z",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    }
+  ],
+  "version": "1.0.1"
 }

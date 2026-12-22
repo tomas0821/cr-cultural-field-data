@@ -10,7 +10,20 @@ authors:
     given-names: Ruhi
     affiliation: "Department of Physics and Astronomy, Ohio University"
 license: MIT
-version: 1.0.0
-date-released: 2026-10-24
+version: 1.0.1
+date-released: 2026-12-22
 repository-code: "https://github.com/tomas0821/cr-cultural-field-data"
 doi: 10.5281/zenodo.23623125
+references:
+  - type: article
+    title: "Where does the cultural field live? A slowly drifting kinship landscape, with no detectable diffusing field, in Costa Rican turnout, 2010–2026"
+    authors:
+      - family-names: Rojas
+        given-names: Tomas
+      - family-names: Thorat
+        given-names: Ruhi
+    journal: "The European Physical Journal B"
+    volume: 99
+    issue: 12
+    year: 2026
+    doi: 10.1140/epjb/s10051-026-01330-z
